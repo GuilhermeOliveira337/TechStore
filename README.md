@@ -1,78 +1,48 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>TechStore - Projeto Web</title>
-</head>
-<body style="font-family: Arial, sans-serif; line-height: 1.6;">
+# TechStore
 
-  <h1>🛒 TechStore</h1>
+Loja virtual de produtos de tecnologia construída em **JavaScript puro**, sem framework. O carrinho, a busca e os filtros funcionam de verdade — não são maquete.
 
-  <p>
-    Projeto de uma loja virtual de tecnologia desenvolvido com foco em layout moderno,
-    responsivo e experiência do usuário.
-  </p>
+**[▶ Ver no ar](https://guilhermeoliveira337.github.io/TechStore/)**
 
-  <hr>
+![Preview do TechStore](./preview.png)
 
-  <h2>📸 Preview do Projeto</h2>
+## O que funciona
 
-  <img src="./assets/previw.png" width="100%" style="border-radius: 10px;">
+- **Carrinho completo** — adicionar, remover, alterar quantidade e recalcular o total
+- **Busca por produto** filtrando a listagem em tempo real conforme você digita
+- **Filtro por categoria** com atualização imediata da grade
+- **Catálogo** montado a partir de uma estrutura de dados em JavaScript, renderizado dinamicamente no DOM
+- **Layout responsivo** para desktop, tablet e celular
 
-  <hr>
+## Por que sem framework
 
-  <h2>🚀 Funcionalidades</h2>
-  <ul>
-    <li>Menu de navegação com categorias</li>
-    <li>Barra de busca de produtos</li>
-    <li>Banner promocional (Black Friday)</li>
-    <li>Listagem de produtos com imagem, descrição e preço</li>
-    <li>Layout moderno com foco em e-commerce</li>
-  </ul>
+Este projeto veio antes do React. A ideia era entender na mão o que uma biblioteca faz por baixo: manipular o DOM, manter estado em memória, re-renderizar a lista quando o estado muda e manter a interface consistente com os dados.
 
-  <hr>
+São 487 linhas de JavaScript escritas para resolver exatamente isso. Quando depois construí o [Vitrine](https://github.com/GuilhermeOliveira337/vitrine-react) em React, cada conceito do framework já tinha um equivalente que eu tinha implementado à mão.
 
-  <h2>🧰 Tecnologias Utilizadas</h2>
-  <ul>
-    <li>HTML5</li>
-    <li>CSS3</li>
-    <li>JavaScript (se aplicável)</li>
-  </ul>
+## Tecnologias
 
-  <hr>
+`HTML5` · `CSS3` · `JavaScript (ES6)` · `Git`
 
-  <h2>🎯 Objetivo do Projeto</h2>
-  <p>
-    Este projeto foi desenvolvido com o objetivo de praticar conceitos de desenvolvimento web,
-    incluindo estruturação de páginas, estilização e construção de interfaces inspiradas em e-commerces reais.
-  </p>
+## Rodando localmente
 
-  <hr>
+```bash
+git clone https://github.com/GuilhermeOliveira337/TechStore.git
+cd TechStore
+```
 
-  <h2>📂 Como Executar</h2>
-  <ol>
-    <li>Clone o repositório:
-      <pre><code>git clone https://github.com/seu-usuario/seu-repositorio.git</code></pre>
-    </li>
-    <li>Abra o arquivo <code>index.html</code> no navegador</li>
-  </ol>
+Abra o `index.html` no navegador — não há dependências nem build.
 
-  <hr>
+## Estrutura
 
-  <h2>📌 Melhorias Futuras</h2>
-  <ul>
-    <li>Integração com backend</li>
-    <li>Sistema de carrinho funcional</li>
-    <li>Login e cadastro de usuários</li>
-    <li>Filtro e ordenação de produtos</li>
-  </ul>
+```
+TechStore/
+├── index.html    # estrutura da página
+├── styles.css    # layout, grade de produtos e responsividade
+├── script.js     # catálogo, carrinho, busca e filtros
+└── assets/       # imagens
+```
 
-  <hr>
+---
 
-  <h2>👨‍💻 Autor</h2>
-  <p>
-    Desenvolvido por <strong>Guilherme Ricardo</strong>
-  </p>
-
-</body>
-</html>
+Desenvolvido por **Guilherme Oliveira** · [LinkedIn](https://www.linkedin.com/in/guilherme-oliveira-frontend)
